@@ -13,7 +13,9 @@ Welcome to the CSL_HCMC Data!
 - Scenario 2: Vision towards 2030. Approved in 2014.
 - Scenario 3: Utopian Vision Autonomous resilient communities. Human scaled cities (SDMC + ARC + CS MIT ML) - 2021.
 
+Table 1: 
 
+Table 2: 
 | No | Name of folder | Name of sub-folder   | Note                           | Preview   |
 | :--| :------------- | :------------------- | :------------------------------| :---------|
 | 1. | Scenario0      | Landuse_scenario_0   | This folder has: the shapefile land use for the model area in 2021. This shapefile includes 6 fields: (1)**TypeCode** - Classification code of land use function, (2) **LandUseTyp** - land-use type, (3) **Storey** - Maximum number of storeys, (4) **Height** = Maximum height in the planning (meter), (5) **BCR**, (6) **FAR** | <img src="https://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/Scenario0/LandUse_0.PNG?raw=true" width="400"> |
@@ -33,7 +35,7 @@ Welcome to the CSL_HCMC Data!
 | 15.| Population | population_model_area | This layer covers population and population density data in district 4 only, predict for 2021 and 2030 using the arithmetical increase method. _Note_: population in Thu Thiem and An Loi Dong: 2021 using population in 2019, 2030: using population in population planning of this ward.| |
 | 16.| POI | POI_model_area | This folder covers 4 point layers: school, medical center, greenery, commercial services. Layer `Education` has 6 units: (1) **Kidergarten**, (2) **Primary school**, (3) **Secondary school**, (4) **High school**,(5) **secondary and high school**, (6) **University/College**. Layer `Medical` has 4 units: **Hospital**, **Specialized Medical Center**, **Clinic**, **Medical Center (commune unit)**. Layer `Commercial_Services` has 7 units: **Market**, **Grocery store**, **Shop**, **Restaurant**, **Hotel**, **mall**, **supermarket**. Layer `GreeneryPark` has only 1 unit: **Park**.| <img src="https://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/POI/POI_model_area/POIs.png?raw=true" width="300">|
 | 17.| OD_2014 | | This folder has 2 layers: OD matrix `2014_HIDS_OD_Matrix` and the HIDS survey sample region `Survey_SampleRegion`. | |
-| 18.| OD_2018 | | | <img arc="https://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/OD_2018/OD_Survey.PNG?raw=true" width="300">| 
+| 18.| OD_2018 | |This layer covers the travel routes between districts and the statistics of the number of trips that start and end in District 4. Data source: Sasaki Project (2018). | <img arc="hhttps://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/OD_2018/OD_Survey.PNG?raw=true" width="300">| 
 
 
 
