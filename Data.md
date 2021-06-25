@@ -32,8 +32,8 @@ Welcome to the CSL_HCMC Data!
 | 14. | Population | population_HCMC | This folder has 2 layers: Poplation in district level and population in ward level. Layer `Population_District_Level` covers population and population density data in Ho Chi Minh city broken by district from 2009 to 2019 (2018 excluded). Layer `Population_Ward_Level` covers population and population density data in Ho Chi Minh city broken by ward in 2009 and 2019.| <img src="https://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/Population/population_HCMC/Population_District.png?raw=true" width="300"> <img src="https://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/Population/population_HCMC/Population_Ward.png?raw=true" width="300"> |
 | 15.| Population | population_model_area | This layer covers population and population density data in district 4 only, predict for 2021 and 2030 using the arithmetical increase method. _Note_: population in Thu Thiem and An Loi Dong: 2021 using population in 2019, 2030: using population in population planning of this ward.| |
 | 16.| POI | POI_model_area | This folder covers 4 point layers: school, medical center, greenery, commercial services. Layer `Education` has 6 units: (1) **Kidergarten**, (2) **Primary school**, (3) **Secondary school**, (4) **High school**,(5) **secondary and high school**, (6) **University/College**. Layer `Medical` has 4 units: **Hospital**, **Specialized Medical Center**, **Clinic**, **Medical Center (commune unit)**. Layer `Commercial_Services` has 7 units: **Market**, **Grocery store**, **Shop**, **Restaurant**, **Hotel**, **mall**, **supermarket**. Layer `GreeneryPark` has only 1 unit: **Park**.| <img src="https://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/POI/POI_model_area/POIs.png?raw=true" width="300">|
-| 17.|
-
+| 17.| OD_2014 | | This folder has 2 layers: OD matrix `2014_HIDS_OD_Matrix` and the HIDS survey sample region `Survey_SampleRegion`. | |
+| 18.| OD_2018 | | | <img arc="https://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/OD_2018/OD_Survey.PNG?raw=true" width="300">| 
 
 
 
