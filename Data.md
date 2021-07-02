@@ -15,7 +15,6 @@ Welcome to the CSL_HCMC Data!
 
 Table 1: 
 
-Table 2: 
 | No | Name of folder | Name of sub-folder   | Note                           | Preview and Data source   |
 | :--| :------------- | :------------------- | :------------------------------| :-------------------------|
 | 1. | Scenario0      | Landuse_scenario_0   | This folder has: the shapefile land use for the model area in 2021. This shapefile includes 6 fields: <br/> (1)**TypeCode** - Classification code of land use function, <br/> (2) **LandUseTyp** - land-use type, <br/> (3) **Storey** - Maximum number of storeys, <br/> (4) **Height** = Maximum height in the planning (meter), <br/> (5) **BCR**, <br/> (6) **FAR** | <img src="https://github.com/CityScope/CSL_HCMC/blob/main/Data/GIS/Scenario0/LandUse_0.PNG?raw=true" width="400"> |
