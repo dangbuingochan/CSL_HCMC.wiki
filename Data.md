@@ -6,7 +6,7 @@ Welcome to the CSL_HCMC Data!
 - Model area: trips outside this area are not modeled
 - Simulation area: agents are explicit simulated and visualized in this area
 - Interaction area: the user can manipulate land uses and mobility modes 
-<img src="https://github.com/dangbuingochan/MIT-project/blob/main/Screen%20Shot%202021-06-17%20at%2021.54.30.png?raw=true" width="300">
+<img src="https://github.com/dangbuingochan/CSL_HCMC/blob/main/Data/GIS/landuse_code/Screen%20Shot%202021-06-17%20at%2021.54.30.png?raw=true" width="300">
 
 - Scenario 0: Model area as really is in 2021.
 - Scenario 1: Model area as it is but with 2030 population.
